@@ -1,5 +1,5 @@
 resource "lab" "main" {
-  title       = "Default branch test - MAIN"
+  title       = "Default branch test - RELEASE"
   description = "Throwaway lab for ticket 4760."
   layout      = resource.layout.main
 
